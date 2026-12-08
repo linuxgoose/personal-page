@@ -49,7 +49,7 @@ Then open <http://localhost:8000>.
 3. Choose the **main** branch and the **/ (root)** folder, then **Save**.
 4. After a minute or so, the site is live at `https://<your-username>.github.io/<repository-name>/`.
 
-The pages link to `/style.css` from the root of the domain. On the temporary `github.io/<repository-name>/` address, styles won't load, so the site looks unstyled until you add your custom domain in the next step. If you'd rather not use a custom domain, name the repository `<your-username>.github.io` and the site is served from the root.
+All links between pages are relative, so the site works on this temporary address as well as on your own domain. If you'd rather not use a custom domain at all, name the repository `<your-username>.github.io` and the site is served from `https://<your-username>.github.io/`.
 
 ## 4. Use your own domain
 

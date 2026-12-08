@@ -5,12 +5,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Not found</title>
   <meta name="robots" content="noindex">
-  <link rel="stylesheet" href="/style.css">
+  <!--
+    This page is shown for every missing address, at any depth, so it can't
+    link to style.css with a relative path. It carries its own small styles.
+  -->
+  <style>
+    :root { color-scheme: light dark; --bg: #fbfaf7; --fg: #1d1d1b; --muted: #6b6a66; --accent: #2f6f4f; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #161615; --fg: #ecebe6; --muted: #9a9993; --accent: #7cc39b; } }
+    body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    main { max-width: 34rem; margin: 0 auto; padding: 4rem 1.25rem; }
+    h1 { font-size: 1.75rem; line-height: 1.2; margin: 0 0 .25rem; }
+    p { margin: 0 0 1rem; }
+    .tagline { color: var(--muted); margin-bottom: 2rem; }
+    a { color: var(--accent); text-underline-offset: .2em; }
+  </style>
 </head>
 <body>
   <main>
     <h1>Nothing here</h1>
     <p class="tagline">That page doesn't exist, or it has moved.</p>
+    <!-- "/" is the home page once you use your own domain. -->
     <p><a href="/">Go to the home page</a></p>
   </main>
 </body>
