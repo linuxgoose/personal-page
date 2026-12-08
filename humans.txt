@@ -1,8 +1,8 @@
 /* PERSON */
-Name: Your Name
-Contact: you@example.com
-From: Your town, Your country
+Name: Jordan Robinson
+Contact: hello@jordanrobinson.org
+From: Somewhere on earth
 
 /* SITE */
 Standards: HTML, CSS
-Software: A text editor
+Software: VS Code

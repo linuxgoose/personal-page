@@ -1,4 +1,4 @@
-Contact: mailto:you@example.com
+Contact: mailto:hello@jordanrobinson.org
 Expires: 2027-12-31T23:59:59Z
 Preferred-Languages: en
-Canonical: https://example.com/.well-known/security.txt
+Canonical: https://jordanrobinson.org/.well-known/security.txt
