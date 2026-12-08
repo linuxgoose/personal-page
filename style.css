@@ -1,0 +1,48 @@
+/* One small stylesheet for every page. Change the four variables to restyle the site. */
+:root {
+  --bg: #fbfaf7;
+  --fg: #1d1d1b;
+  --muted: #6b6a66;
+  --accent: #2f6f4f;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #161615;
+    --fg: #ecebe6;
+    --muted: #9a9993;
+    --accent: #7cc39b;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+main {
+  max-width: 34rem;
+  margin: 0 auto;
+  padding: 4rem 1.25rem;
+}
+
+h1 { font-size: 1.75rem; line-height: 1.2; margin: 0 0 .25rem; }
+h2 { font-size: 1.1rem; margin: 2.5rem 0 .5rem; }
+p, ul { margin: 0 0 1rem; }
+ul { padding-left: 1.1rem; }
+
+.tagline { color: var(--muted); margin-bottom: 2rem; }
+.small { color: var(--muted); font-size: .875rem; }
+
+a { color: var(--accent); text-underline-offset: .2em; }
+a:hover { text-decoration-thickness: 2px; }
+
+.links { list-style: none; padding: 0; }
+.links li { margin: 0 0 .4rem; }
+
+footer { margin-top: 3rem; }

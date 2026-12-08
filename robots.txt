@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+# Keeps well-behaved crawlers out of the example unlisted page.
+# Don't list your real unlisted folder here: this file is public,
+# so listing it would reveal the path. Use the noindex meta tag instead.
+Disallow: /unlisted-example/
